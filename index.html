@@ -164,7 +164,7 @@
     /* ── number buttons ── */
     .num-panel {
       width: 100%; max-width: 680px;
-      padding: 12px 0 4px;
+      padding: 12px 0 max(40px, env(safe-area-inset-bottom));
     }
 
     .num-panel-title {
@@ -295,7 +295,7 @@
 
 <script>
   // ── State ──────────────────────────────────────────────
-  const TOTAL = 10;
+  const TOTAL = 100;
   let a, b, answer, correct, streak, score, qNum;
 
   function init() {
